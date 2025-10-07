@@ -1,0 +1,105 @@
+.all{
+    display: grid;
+    grid-template-columns: repeat(4,1fr); 
+    gap: 50px;
+    margin-left: 50px;
+    margin-top: 80px;
+}
+
+
+
+
+.overal{
+    
+   background-color: whitesmoke;
+   height: 600px;
+   width: 250px;
+ 
+}
+
+.firstimg{
+    width: 250px;
+    height: 250px;
+    
+}
+
+.link{
+    text-decoration: none;
+    color: black;
+}
+p{
+    font-size: 20px;
+}
+
+button{
+    background-color: red;
+    color: white;
+    border-radius: 3px;
+    border: none; 
+    padding: 7px;
+    margin-bottom: 10px;
+}
+
+.first{
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.amt{
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.mrp{
+    padding-top: 12px;
+    color: grey;
+}
+
+.dis{
+    text-decoration: line-through;
+    padding-top: 12px;
+    color: grey;
+}
+
+.off{
+    padding-top: 12px;
+   
+    
+ 
+}
+
+.save{
+    border: 1px solid#7FDA69;
+    background-color: #7FDA69;
+    padding: 3px;
+    margin-left: 5px;
+    
+}
+.tick{
+    color: orange;
+    margin-top: 5px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-left: 2px;
+}
+
+.prime{
+    color: #0679FF;
+    font-weight: bold;
+    margin-top: 5px;
+    font-size: 15px;
+   
+}
+
+.punnagai{
+    display: flex;
+}
+
+.button1{
+    color: black;
+    background-color: #FFCE12;
+    border-radius: 20px;
+    margin-top: 10px;
+    margin-left: 5px;
+}
